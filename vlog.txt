@@ -1,0 +1,340 @@
+09:28:35 #23657 run 46125825901.1: exit 0 REJECTED
+09:28:35 #23646 run 46125803426.1: exit 0 
+09:28:35 #23627 run 46125706120.1: exit 0 
+09:28:36 #23665 run 46125848736.1: exit 0 REJECTED
+09:28:39 #23672 run 46125873734.1: exit 0 REJECTED
+09:28:43 #23679 run 46125900356.1: exit 0 
+09:28:45 #23683 run 46125921915.1: exit 0 REJECTED
+09:28:49 #23687 run 46125940845.1: exit 0 REJECTED
+09:28:53 #23714 run 46126045590.1: exit 0 
+09:28:57 #23761 run 46126272468.1: exit 0 REJECTED
+09:29:01 #23764 run 46126293166.1: exit 0 
+09:29:02 #23766 run 46126296837.1: exit 0 REJECTED
+09:29:07 #23770 run 46126313941.1: exit 0 REJECTED
+09:29:10 #23809 run 46126551392.1: exit 0 
+09:29:12 #23811 run 46126558960.1: exit 0 REJECTED
+09:29:18 #23813 run 46126566181.1: exit 0 
+09:29:18 #23914 run 46127047275.1: exit 0 REJECTED
+09:29:19 #23912 run 46127038171.1: exit 0 REJECTED
+09:29:19 #23823 run 46126590306.1: exit 0 REJECTED
+09:29:20 #23824 run 46126598613.1: exit 0 REJECTED
+09:29:20 #23817 run 46126582152.1: exit 0 REJECTED
+09:29:20 #23816 run 46126573390.1: exit 0 REJECTED
+09:29:20 #23827 run 46126605910.1: exit 0 REJECTED
+09:29:21 #23892 run 46126952771.1: exit 0 REJECTED
+09:29:23 #23967 run 46127301762.1: exit 0 REJECTED
+09:29:23 #23936 run 46127156252.1: exit 0 REJECTED
+09:29:23 #23966 run 46127299893.1: exit 0 REJECTED
+09:29:24 #23950 run 46127208104.1: exit 0 REJECTED
+09:29:24 #23962 run 46127275004.1: exit 0 REJECTED
+09:29:24 #23946 run 46127190312.1: exit 0 REJECTED
+09:29:24 #23955 run 46127227868.1: exit 0 REJECTED
+09:29:24 #23957 run 46127246616.1: exit 0 REJECTED
+09:29:26 #24021 run 46127569039.1: exit 0 
+09:29:27 #23975 run 46127325114.1: exit 0 REJECTED
+09:29:27 #24045 run 46127662083.1: exit 0 REJECTED
+09:29:27 #24070 run 46127764256.1: exit 0 REJECTED
+09:29:27 #24050 run 46127673667.1: exit 0 REJECTED
+09:29:28 #24071 run 46127766516.1: exit 0 REJECTED
+09:29:28 #24105 run 46127864636.1: exit 0 REJECTED
+09:29:28 #24052 run 46127683743.1: exit 0 REJECTED
+09:29:28 #24106 run 46127875715.1: exit 0 REJECTED
+09:29:28 #24109 run 46127886561.1: exit 0 REJECTED
+09:29:28 #23986 run 46127363430.1: exit 0 REJECTED
+09:29:29 #24110 run 46127886828.1: exit 0 REJECTED
+09:29:29 #24117 run 46127907465.1: exit 0 REJECTED
+09:29:29 #23978 run 46127340766.1: exit 0 REJECTED
+09:29:29 #24112 run 46127895964.1: exit 0 REJECTED
+09:29:30 #24094 run 46127821088.1: exit 0 REJECTED
+09:29:30 #24125 run 46127928455.1: exit 0 REJECTED
+09:29:30 #24119 run 46127917111.1: exit 0 REJECTED
+09:29:31 #24128 run 46127938487.1: exit 0 REJECTED
+09:29:32 #24138 run 46127982974.1: exit 0 REJECTED
+09:29:32 #24168 run 46128126338.1: exit 0 REJECTED
+09:29:32 #24146 run 46128019097.1: exit 0 REJECTED
+09:29:32 #24148 run 46128028998.1: exit 0 REJECTED
+09:29:32 #24142 run 46128007195.1: exit 0 REJECTED
+09:29:32 #24135 run 46127960489.1: exit 0 REJECTED
+09:29:32 #24131 run 46127950553.1: exit 0 REJECTED
+09:29:32 #24181 run 46128154465.1: exit 0 REJECTED
+09:29:33 #24188 run 46128182790.1: exit 0 REJECTED
+09:29:33 run 46129978670.1 (oeis-a284760.R1.H1): no artifact yet (try 1)
+09:29:34 #24193 run 46128193737.1: exit 0 
+09:29:34 #24178 run 46128151232.1: exit 0 REJECTED
+09:29:36 run 46120896123.1 (oeis-a055008): no artifact yet (try 1)
+09:29:36 run 46129000569.1 (oeis-a055231): no artifact yet (try 1)
+09:29:36 #24202 run 46128219651.1: exit 0 REJECTED
+09:29:36 #24237 run 46128360337.1: exit 0 REJECTED
+09:29:37 #21697 run 46116814171.1: exit 0 REJECTED
+09:29:38 #24854 run 46130594731.1: exit 0 REJECTED
+09:29:38 #24829 run 46130489312.1: exit 0 REJECTED
+09:29:38 #21774 run 46117440505.1: exit 0 REJECTED
+09:29:39 run 46120903668.1 (oeis-a059304): no artifact yet (try 1)
+09:29:39 run 46129978670.1 (oeis-a284760.R1.H1): no artifact yet (try 2)
+09:29:39 run 46129005232.1 (oeis-a067745): no artifact yet (try 1)
+09:29:40 #24727 run 46130089656.1: exit 0 REJECTED
+09:29:40 run 46120925826.1 (oeis-a083451): no artifact yet (try 1)
+09:29:40 run 46120911796.1 (oeis-a061101): no artifact yet (try 1)
+09:29:40 run 46120921276.1 (oeis-a076771): no artifact yet (try 1)
+09:29:40 #24767 run 46130229917.1: exit 0 REJECTED
+09:29:40 run 46120928416.1 (oeis-a090518): no artifact yet (try 1)
+09:29:40 #21724 run 46116989764.1: exit 0 REJECTED
+09:29:40 #21751 run 46117273609.1: exit 0 REJECTED
+09:29:40 run 46120909419.1 (oeis-a061100): no artifact yet (try 1)
+09:29:40 #24805 run 46130392743.1: exit 0 REJECTED
+09:29:41 run 46120931817.1 (oeis-a090523): no artifact yet (try 1)
+09:29:41 run 46120937174.1 (oeis-a090525): no artifact yet (try 1)
+09:29:41 run 46123737208.1 (oeis-a101425): no artifact yet (try 1)
+09:29:41 run 46123727709.1 (oeis-a101424): no artifact yet (try 1)
+09:29:41 run 46124344094.1 (oeis-a109746): no artifact yet (try 1)
+09:29:41 run 46128588425.1 (oeis-a124129): no artifact yet (try 1)
+09:29:41 run 46127595234.1 (oeis-a123329): no artifact yet (try 1)
+09:29:41 run 46120946330.1 (oeis-a155151): no artifact yet (try 1)
+09:29:41 run 46120941128.1 (oeis-a143727): no artifact yet (try 1)
+09:29:41 run 46129007677.1 (oeis-a156849): no artifact yet (try 1)
+09:29:41 run 46127138233.1 (oeis-a156870): no artifact yet (try 1)
+09:29:41 #21712 run 46116909739.1: exit 0 REJECTED
+09:29:41 run 46126976058.1 (oeis-a156869): no artifact yet (try 1)
+09:29:41 #21764 run 46117368428.1: exit 0 REJECTED
+09:29:42 #24664 run 46130105310.1: exit 0 
+09:29:42 run 46123723479.1 (oeis-a178534): no artifact yet (try 1)
+09:29:42 run 46129009217.1 (oeis-a187035): no artifact yet (try 1)
+09:29:42 run 46125257438.1 (oeis-a179194): no artifact yet (try 1)
+09:29:42 run 46127846222.1 (oeis-a196020): no artifact yet (try 1)
+09:29:42 run 46120958136.1 (oeis-a195986): no artifact yet (try 1)
+09:29:42 run 46128150616.1 (oeis-a211343): no artifact yet (try 1)
+09:29:42 run 46122857042.1 (oeis-a208598): no artifact yet (try 1)
+09:29:42 run 46129013514.1 (oeis-a196279): no artifact yet (try 1)
+09:29:42 run 46128980231.1 (oeis-a214972): no artifact yet (try 1)
+09:29:42 run 46126639666.1 (oeis-a206824): no artifact yet (try 1)
+09:29:42 run 46120969233.1 (oeis-a239050): no artifact yet (try 1)
+09:29:42 run 46123069393.1 (oeis-a238873): no artifact yet (try 1)
+09:29:42 run 46120973673.1 (oeis-a240434): no artifact yet (try 1)
+09:29:42 run 46126015655.1 (oeis-a293821): no artifact yet (try 1)
+09:29:42 run 46120983312.1 (oeis-a275527): no artifact yet (try 1)
+09:29:42 run 46120978912.1 (oeis-a248006): no artifact yet (try 1)
+09:29:43 run 46127100589.1 (oeis-a293822): no artifact yet (try 1)
+09:29:43 run 46120998816.1 (oeis-a319528): no artifact yet (try 1)
+09:29:44 run 46120990637.1 (oeis-a308190): no artifact yet (try 1)
+09:29:44 run 46120994798.1 (oeis-a308194): no artifact yet (try 1)
+09:29:44 run 46125709476.1 (oeis-a321580): no artifact yet (try 1)
+09:29:44 run 46120987021.1 (oeis-a307985): no artifact yet (try 1)
+09:29:44 run 46129812791.1 (oeis-a340581): no artifact yet (try 1)
+09:29:44 run 46129511922.1 (oeis-a340061): no artifact yet (try 1)
+09:29:44 run 46121009336.1 (oeis-a381005): no artifact yet (try 1)
+09:29:44 run 46125244959.1 (oeis-a371835): no artifact yet (try 1)
+09:29:44 run 46121003757.1 (oeis-a356492): no artifact yet (try 1)
+09:29:44 run 46128618794.1 (oeis-a379633): no artifact yet (try 1)
+09:29:44 run 46123032057.1 (oeis-a388712): no artifact yet (try 1)
+09:29:44 run 46123107686.1 (oeis-a387118): no artifact yet (try 1)
+09:29:44 run 46123142373.1 (oeis-a388713): no artifact yet (try 1)
+09:29:44 run 46122993696.1 (oeis-a388711): no artifact yet (try 1)
+09:29:45 run 46130118618.1 (oeis-a391620): no artifact yet (try 1)
+09:29:45 run 46130504156.1 (oeis-a391629): no artifact yet (try 1)
+09:29:45 run 46120875378.1 (mo-415812): no artifact yet (try 1)
+09:29:45 run 46120883207.1 (mo-466776): no artifact yet (try 1)
+09:29:45 run 46121012281.1 (wp-williamson-conjecture): no artifact yet (try 1)
+09:30:02 #9469 run 46129504026.1: exit 0 merged by git
+09:30:06 #9472 run 46129500696.1: exit 0 merged by git
+09:30:06 #9399 run 46129508401.1: exit 0 merged by git
+09:30:09 #17620 run 46130243376.1: exit 0 merged by git
+09:30:12 #2399 run b2399-6dd3f7207a0c.3: exit 0 
+09:30:16 #19210 run 46104298657.1: exit 0 merged by git
+09:30:16 #15037 run 46130231085.1: exit 0 merged by git
+09:30:24 #19213 run 46104307561.1: exit 0 merged by git
+09:30:24 #2423 run b2423-632738d5f591.3: exit 0 merged by git
+09:30:25 #2347 run b2347-915e49585927.3: exit 0 already on main
+09:30:25 #19212 run 46104302783.1: exit 0 already on main
+09:30:25 #15033 run 46130219229.1: exit 0 merged by git
+09:30:25 #19208 run 46104291593.1: exit 0 merged by git
+09:30:25 #15029 run 46130207871.1: exit 0 merged by git
+09:30:25 #2692 run b2692-a09a3f4ec228.3: exit 0 already on main
+09:30:25 #17364 run 46130285961.1: exit 0 merged by git
+09:30:25 #17361 run 46130265298.1: exit 0 merged by git
+09:30:25 #17358 run 46130254407.1: exit 0 merged by git
+09:30:25 run 46129978670.1 (oeis-a284760.R1.H1): no artifact after 3 tries, left to the batch checker
+09:30:25 run 46120896123.1 (oeis-a055008): no artifact yet (try 2)
+09:30:25 run 46120903668.1 (oeis-a059304): no artifact yet (try 2)
+09:30:25 #17362 run 46130275851.1: exit 0 merged by git
+09:30:25 run 46129000569.1 (oeis-a055231): no artifact yet (try 2)
+09:30:25 run 46120909419.1 (oeis-a061100): no artifact yet (try 2)
+09:30:25 #19214 run 46104315849.1: exit 0 merged by git
+09:30:27 run 46120911796.1 (oeis-a061101): no artifact yet (try 2)
+09:30:27 run 46120921276.1 (oeis-a076771): no artifact yet (try 2)
+09:30:27 run 46129005232.1 (oeis-a067745): no artifact yet (try 2)
+09:30:27 run 46120925826.1 (oeis-a083451): no artifact yet (try 2)
+09:30:27 run 46120928416.1 (oeis-a090518): no artifact yet (try 2)
+09:30:27 run 46120931817.1 (oeis-a090523): no artifact yet (try 2)
+09:30:27 run 46123737208.1 (oeis-a101425): no artifact yet (try 2)
+09:30:27 run 46120937174.1 (oeis-a090525): no artifact yet (try 2)
+09:30:27 run 46123727709.1 (oeis-a101424): no artifact yet (try 2)
+09:30:27 run 46120941128.1 (oeis-a143727): no artifact yet (try 2)
+09:30:27 run 46124344094.1 (oeis-a109746): no artifact yet (try 2)
+09:30:27 run 46127595234.1 (oeis-a123329): no artifact yet (try 2)
+09:30:27 run 46128588425.1 (oeis-a124129): no artifact yet (try 2)
+09:30:28 run 46126976058.1 (oeis-a156869): no artifact yet (try 2)
+09:30:28 run 46129007677.1 (oeis-a156849): no artifact yet (try 2)
+09:30:28 run 46120946330.1 (oeis-a155151): no artifact yet (try 2)
+09:30:28 run 46127138233.1 (oeis-a156870): no artifact yet (try 2)
+09:30:28 run 46129009217.1 (oeis-a187035): no artifact yet (try 2)
+09:30:28 run 46125257438.1 (oeis-a179194): no artifact yet (try 2)
+09:30:28 run 46120958136.1 (oeis-a195986): no artifact yet (try 2)
+09:30:28 run 46123723479.1 (oeis-a178534): no artifact yet (try 2)
+09:30:28 run 46126639666.1 (oeis-a206824): no artifact yet (try 2)
+09:30:28 run 46127846222.1 (oeis-a196020): no artifact yet (try 2)
+09:30:28 run 46129013514.1 (oeis-a196279): no artifact yet (try 2)
+09:30:28 run 46122857042.1 (oeis-a208598): no artifact yet (try 2)
+09:30:28 run 46128150616.1 (oeis-a211343): no artifact yet (try 2)
+09:30:29 #2806 run b2806-271c22eed037.3: exit 0 merged by git
+09:30:29 #2847 run b2847-ea098e1ed273.3: exit 0 merged by git
+09:30:29 #2852 run b2852-d72a0c6fad81.3: exit 0 already on main
+09:30:33 run 46128980231.1 (oeis-a214972): no artifact yet (try 2)
+09:30:35 run 46123069393.1 (oeis-a238873): no artifact yet (try 2)
+09:30:37 run 46120969233.1 (oeis-a239050): no artifact yet (try 2)
+09:30:40 run 46120973673.1 (oeis-a240434): no artifact yet (try 2)
+09:30:42 run 46120978912.1 (oeis-a248006): no artifact yet (try 2)
+09:30:45 run 46120983312.1 (oeis-a275527): no artifact yet (try 2)
+09:30:47 run 46126015655.1 (oeis-a293821): no artifact yet (try 2)
+09:30:49 run 46127100589.1 (oeis-a293822): no artifact yet (try 2)
+09:30:51 run 46120987021.1 (oeis-a307985): no artifact yet (try 2)
+09:30:53 run 46120990637.1 (oeis-a308190): no artifact yet (try 2)
+09:30:56 run 46120994798.1 (oeis-a308194): no artifact yet (try 2)
+09:30:58 run 46120998816.1 (oeis-a319528): no artifact yet (try 2)
+09:31:00 run 46125709476.1 (oeis-a321580): no artifact yet (try 2)
+09:31:02 run 46129511922.1 (oeis-a340061): no artifact yet (try 2)
+09:31:04 run 46129812791.1 (oeis-a340581): no artifact yet (try 2)
+09:31:06 run 46121003757.1 (oeis-a356492): no artifact yet (try 2)
+09:31:08 run 46129000569.1 (oeis-a055231): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120896123.1 (oeis-a055008): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120903668.1 (oeis-a059304): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120911796.1 (oeis-a061101): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120925826.1 (oeis-a083451): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46129005232.1 (oeis-a067745): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120909419.1 (oeis-a061100): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120921276.1 (oeis-a076771): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120931817.1 (oeis-a090523): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120928416.1 (oeis-a090518): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46120937174.1 (oeis-a090525): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46123727709.1 (oeis-a101424): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46123737208.1 (oeis-a101425): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46124344094.1 (oeis-a109746): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46127595234.1 (oeis-a123329): no artifact after 3 tries, left to the batch checker
+09:31:08 run 46128588425.1 (oeis-a124129): no artifact after 3 tries, left to the batch checker
+09:31:09 run 46120941128.1 (oeis-a143727): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46120946330.1 (oeis-a155151): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46129007677.1 (oeis-a156849): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46125257438.1 (oeis-a179194): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46127138233.1 (oeis-a156870): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46126976058.1 (oeis-a156869): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46129009217.1 (oeis-a187035): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46123723479.1 (oeis-a178534): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46120958136.1 (oeis-a195986): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46127846222.1 (oeis-a196020): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46126639666.1 (oeis-a206824): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46122857042.1 (oeis-a208598): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46129013514.1 (oeis-a196279): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46128150616.1 (oeis-a211343): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46123069393.1 (oeis-a238873): no artifact after 3 tries, left to the batch checker
+09:31:10 run 46128980231.1 (oeis-a214972): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46120969233.1 (oeis-a239050): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46120973673.1 (oeis-a240434): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46120978912.1 (oeis-a248006): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46120983312.1 (oeis-a275527): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46126015655.1 (oeis-a293821): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46125244959.1 (oeis-a371835): no artifact yet (try 2)
+09:31:11 run 46127100589.1 (oeis-a293822): no artifact after 3 tries, left to the batch checker
+09:31:11 run 46121009336.1 (oeis-a381005): no artifact yet (try 2)
+09:31:11 run 46128618794.1 (oeis-a379633): no artifact yet (try 2)
+09:31:11 run 46122993696.1 (oeis-a388711): no artifact yet (try 2)
+09:31:11 run 46123107686.1 (oeis-a387118): no artifact yet (try 2)
+09:31:11 run 46123032057.1 (oeis-a388712): no artifact yet (try 2)
+09:31:11 run 46123142373.1 (oeis-a388713): no artifact yet (try 2)
+09:31:11 run 46120875378.1 (mo-415812): no artifact yet (try 2)
+09:31:11 run 46130504156.1 (oeis-a391629): no artifact yet (try 2)
+09:31:11 run 46130118618.1 (oeis-a391620): no artifact yet (try 2)
+09:31:13 run 46120987021.1 (oeis-a307985): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46120990637.1 (oeis-a308190): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46129511922.1 (oeis-a340061): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46120994798.1 (oeis-a308194): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46120998816.1 (oeis-a319528): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46125709476.1 (oeis-a321580): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46129812791.1 (oeis-a340581): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46120883207.1 (mo-466776): no artifact yet (try 2)
+09:31:13 run 46121003757.1 (oeis-a356492): no artifact after 3 tries, left to the batch checker
+09:31:13 run 46121012281.1 (wp-williamson-conjecture): no artifact yet (try 2)
+09:31:20 #2977 run b2977-2c0240974d05.3: exit 0 
+09:31:20 #3011 run b3011-906a7d6f6b28.3: exit 0 
+09:31:20 #4294 run b4294-cd5e75ac63c6.3: exit 0 
+09:31:20 #2997 run b2997-1a3199f68a34.3: exit 0 
+09:31:33 #2932 run b2932-bc143df955a2.3: exit 0 merged by git
+09:31:37 #24863 run 46130662060.1: exit 0 
+09:31:39 run 46125244959.1 (oeis-a371835): no artifact after 3 tries, left to the batch checker
+09:31:39 #4252 run b4252-881c58d7d855.3: exit 0 merged by git
+09:31:39 #3120 run b3120-c26260e93938.3: exit 0 merged by git
+09:31:39 #2913 run b2913-582c868d1922.3: exit 0 merged by git
+09:31:39 #2949 run b2949-1a602f935257.3: exit 0 merged by git
+09:31:39 #3134 run b3134-c0048c81db9d.3: exit 0 merged by git
+09:31:39 #2908 run b2908-1401a7121161.3: exit 0 merged by git
+09:31:40 #2969 run b2969-d2756c513dce.3: exit 0 merged by git
+09:31:40 #4273 run b4273-58c9a6d45e1b.3: exit 0 merged by git
+09:31:40 #4268 run b4268-b18608dc34ba.3: exit 0 merged by git
+09:31:40 #19215 run 46104317992.1: exit 0 merged by git
+09:31:40 run 46121009336.1 (oeis-a381005): no artifact after 3 tries, left to the batch checker
+09:31:40 #2898 run b2898-26ad26b5cbd4.3: exit 0 merged by git
+09:31:40 run 46128618794.1 (oeis-a379633): no artifact after 3 tries, left to the batch checker
+09:31:40 #3109 run b3109-b2deb0b87bdd.3: exit 0 merged by git
+09:31:41 run 46123107686.1 (oeis-a387118): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46122993696.1 (oeis-a388711): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46123032057.1 (oeis-a388712): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46130118618.1 (oeis-a391620): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46123142373.1 (oeis-a388713): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46130504156.1 (oeis-a391629): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46120875378.1 (mo-415812): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46120883207.1 (mo-466776): no artifact after 3 tries, left to the batch checker
+09:31:41 run 46121012281.1 (wp-williamson-conjecture): no artifact after 3 tries, left to the batch checker
+09:31:48 #19218 run 46104348271.1: exit 0 merged by git
+09:31:48 #19217 run 46104345056.1: exit 0 merged by git
+09:31:48 #19216 run 46104322728.1: exit 0 merged by git
+09:31:55 #19220 run 46104349384.1: exit 0 merged by git
+09:32:00 #19225 run 46104363411.1: exit 0 merged by git
+09:32:00 #19219 run 46104350974.1: exit 0 merged by git
+09:32:00 #19226 run 46104373366.1: exit 0 merged by git
+09:32:00 #19231 run 46109091265.1: exit 0 merged by git
+09:32:00 #19230 run 46104388553.1: exit 0 merged by git
+09:32:00 #19228 run 46104384072.1: exit 0 merged by git
+09:32:00 #19224 run 46104356817.1: exit 0 merged by git
+09:32:00 #19227 run 46104379339.1: exit 0 merged by git
+09:32:01 #24896 run 46130863857.1: exit 0 
+09:32:10 #19233 run 46104417674.1: exit 0 merged by git
+09:32:10 #19221 run 46104351230.1: exit 0 merged by git
+09:32:10 #19223 run 46104357219.1: exit 0 merged by git
+09:32:10 #19222 run 46104353660.1: exit 0 merged by git
+09:32:10 #19232 run 46104417230.1: exit 0 merged by git
+09:32:10 #19234 run 46104424979.1: exit 0 merged by git
+09:32:10 #19229 run 46104386810.1: exit 0 merged by git
+09:32:13 #19240 run 46104469568.1: exit 0 merged by git
+09:32:23 #19237 run 46104446696.1: exit 0 merged by git
+09:32:23 #19239 run b19239-39bd3580462f.3: exit 0 merged by git
+09:32:23 #16892 run 46130738165.1: exit 0 merged by git
+09:32:23 #19238 run 46104447477.1: exit 0 merged by git
+09:32:23 #19236 run 46104434751.1: exit 0 merged by git
+09:32:23 #19241 run 46104472243.1: exit 0 merged by git
+09:32:23 #19235 run 46104427948.1: exit 0 merged by git
+09:32:37 #19246 run 46104491920.1: exit 0 merged by git
+09:32:37 #19250 run 46104508187.1: exit 0 merged by git
+09:32:37 #19245 run 46104491559.1: exit 0 merged by git
+09:32:37 #19244 run 46104483777.1: exit 0 merged by git
+09:32:37 #19242 run 46104476200.1: exit 0 merged by git
+09:32:37 #19252 run 46104517952.1: exit 0 merged by git
+09:32:37 #19251 run 46104512619.1: exit 0 merged by git
+09:32:37 #19239 run 46129157884.1: exit 0 already on main
+09:32:37 #19247 run 46104499726.1: exit 0 merged by git
+09:32:38 #19243 run 46104481599.1: exit 0 merged by git
+09:32:44 #19256 run 46104534252.1: exit 0 merged by git
+09:32:44 #19259 run 46104537340.1: exit 0 merged by git
+09:32:44 #19258 run 46104537683.1: exit 0 merged by git
+09:32:44 #19260 run 46109106954.1: exit 0 merged by git
+09:32:44 #19255 run 46104532728.1: exit 0 merged by git
+09:32:44 #19257 run 46104535121.1: exit 0 merged by git
+09:32:52 #19261 run 46104555164.1: exit 0 merged by git
+09:32:55 #19262 run 46104557319.1: exit 0 merged by git
